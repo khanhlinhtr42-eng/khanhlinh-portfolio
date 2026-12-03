@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khánh Linh — Brand Executive Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio của Khánh Linh — Brand Executive. Các dự án đã thực hiện (Kolia AI, Elprairie, MoMo IMC) và 6 vai trò cốt lõi trong Brand & Content Marketing."
+  />
+
+  <!-- Google Fonts bo tròn không chân hỗ trợ đầy đủ tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Dancing+Script:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Thanh tiến độ đọc trang -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Thanh điều hướng Editorial cố định -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark-wrap">
+        <span class="monogram-mini" aria-hidden="true">KL</span>
+        <span class="brand-mark" id="brandMark">Khánh Linh.</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="#projects" data-ui="navProjects">Dự án đã thực hiện</a>
+        <a href="#roles" data-ui="navRoles">Vai trò đảm nhiệm</a>
+        <a href="#experience" data-ui="navExperience">Kinh nghiệm &amp; Học vấn</a>
+        <a href="#contact" data-ui="navContact">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Công tắc chuyển ngôn ngữ VIE / ENG -->
+        <div class="lang-switch" role="group" aria-label="Chuyển ngôn ngữ Việt / Anh">
+          <button type="button" class="lang-btn is-active" data-lang="vi" aria-pressed="true">VIE</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+
+        <a href="#contact" class="btn btn-pill btn-dark" data-ui="navCta">Kết nối ngay</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Mở menu điều hướng"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#projects" data-ui="mobileProjects">Các dự án đã thực hiện</a>
+      <a href="#roles" data-ui="mobileRoles">Các vai trò đã đảm nhiệm</a>
+      <a href="#experience" data-ui="mobileExperience">Kinh nghiệm &amp; Học vấn</a>
+      <a href="#contact" data-ui="mobileContact">Liên hệ ứng tuyển</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- PROFILE CÁ NHÂN (HERO — NỀN KEM EDITORIAL PASTEL) -->
+    <section class="chapter-cream hero-section">
+      <div class="ambient-bg" aria-hidden="true">
+        <span class="ambient-orb orb-rose"></span>
+        <span class="ambient-orb orb-sage"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="availability-pill reveal-hero">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="availabilityText">Sẵn sàng cho vị trí Brand Executive</span>
+          </div>
+
+          <p class="eyebrow reveal-hero" id="heroEyebrow">PORTFOLIO • BRAND &amp; CONTENT MARKETING</p>
+
+          <h1 class="hero-title" id="heroTitle" aria-label="Khánh Linh Brand Executive"></h1>
+
+          <p class="hero-sub reveal-hero" id="heroSub"></p>
+
+          <div class="hero-cta reveal-hero">
+            <a href="#projects" class="btn btn-primary">
+              <span data-ui="heroBtnProjects">Xem các dự án</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#roles" class="btn btn-ghost" data-ui="heroBtnRoles">Các vai trò đảm nhiệm</a>
+            <button type="button" class="btn btn-ghost" id="copyEmailHero">
+              <span data-ui="heroBtnCopyEmail">Copy Email</span>
+            </button>
+            <a href="#" class="btn btn-ghost" id="cvDownloadBtn" hidden download="CV-Trinh-Khanh-Linh.pdf" data-ui="heroBtnCv">
+              Tải CV (PDF) ↓
+            </a>
+          </div>
+
+          <div class="hero-meta-quote reveal-hero">
+            <span class="hashtag-pill" id="heroHashtag">#Human_centric</span>
+            <div class="philosophy-wrap">
+              <p class="philosophy-text" id="heroPhilosophy"></p>
+              <svg class="brush-underline" viewBox="0 0 260 14" fill="none" aria-hidden="true">
+                <path d="M2 9.5C68 3 164 2.5 258 8" stroke="#C98A96" stroke-width="2" stroke-linecap="round"/>
+                <path d="M26 12.5C94 8.5 174 8 238 11" stroke="#DFB1BA" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Khung chân dung dáng Vòm (Arch-Frame Editorial) -->
+        <aside class="hero-visual reveal-hero" aria-label="Hồ sơ Khánh Linh">
+          <div class="arch-frame-outer">
+            <div class="monogram-seal" aria-hidden="true">
+              <span>KL</span>
+            </div>
+            <div class="editorial-portrait-card" id="portraitCard"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PHẦN 1: CÁC DỰ ÁN ĐÃ THỰC HIỆN (SLIDE HÀNG NGANG — GẦN NHẤT -> LÂU NHẤT) -->
+    <section class="section chapter-white projects-section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow" data-ui="projectsEyebrow">PHẦN 1 • GẦN NHẤT → LÂU NHẤT</p>
+            <h2 class="section-title" data-ui-html="projectsTitleHtml">
+              Các dự án <em>đã thực hiện</em>
+            </h2>
+          </div>
+          <div class="carousel-controls" aria-label="Điều khiển slide dự án">
+            <span class="carousel-hint" data-ui="carouselHint">Tự động lướt • Di chuột để dừng • Click dự án xem chi tiết</span>
+            <div class="carousel-nav-btns">
+              <button type="button" class="carousel-btn" id="projPrevBtn" aria-label="Dự án trước">←</button>
+              <button type="button" class="carousel-btn" id="projNextBtn" aria-label="Dự án tiếp theo">→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-carousel-viewport">
+          <div class="projects-carousel-track" id="projectsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHẦN 2: CÁC VAI TRÒ ĐÃ ĐẢM NHIỆM (6 VAI TRÒ + HÌNH ẢNH/VIDEO MINH CHỨNG) -->
+    <section class="section chapter-blush roles-section" id="roles">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow" data-ui="rolesEyebrow">PHẦN 2 • NĂNG LỰC THỰC CHIẾN</p>
+            <h2 class="section-title">
+              <span class="scribble-wrap">
+                <span data-ui="rolesTitleScribble">Các vai trò</span>
+                <svg class="scribble-oval" viewBox="0 0 210 76" fill="none" aria-hidden="true">
+                  <path d="M22 52C6 36 18 14 68 9C132 3 196 16 202 38C208 58 156 71 92 69C38 68 12 52 28 31" stroke="#C47C8A" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <em data-ui="rolesTitleEm">đã đảm nhiệm</em>
+            </h2>
+          </div>
+        </div>
+
+        <div class="roles-showcase-list" id="rolesList"></div>
+      </div>
+    </section>
+
+    <!-- CHƯƠNG 3: KINH NGHIỆM LÀM VIỆC & HỌC VẤN -->
+    <section class="section chapter-cream experience-section" id="experience">
+      <div class="container">
+        <div class="exp-edu-grid">
+          <div class="exp-column">
+            <div class="section-head compact reveal">
+              <p class="eyebrow" data-ui="expEyebrow">HÀNH TRÌNH NGHỀ NGHIỆP</p>
+              <h2 class="section-title" data-ui-html="expTitleHtml">Kinh nghiệm <em>làm việc</em></h2>
+            </div>
+            <ol class="timeline-list" id="experienceList"></ol>
+          </div>
+
+          <div class="edu-column">
+            <div class="section-head compact reveal">
+              <p class="eyebrow" data-ui="eduEyebrow">NỀN TẢNG HỌC THUẬT</p>
+              <h2 class="section-title" data-ui="eduTitle">Học vấn</h2>
+            </div>
+            <div class="edu-cards" id="educationList"></div>
+
+            <div class="tools-card reveal" id="toolsCard">
+              <p class="note-label" data-ui="toolsLabel">KỸ NĂNG &amp; CÔNG CỤ</p>
+              <ul class="card-role-bullets" id="toolsList"></ul>
+            </div>
+
+            <div class="editorial-note-card reveal">
+              <p class="note-label" data-ui="careerGoalLabel">ĐỊNH HƯỚNG NGHỀ NGHIỆP</p>
+              <p class="note-text" data-ui-html="careerGoalHtml">
+                Tìm kiếm cơ hội ở vị trí <strong>Brand Executive</strong> — nơi tôi có thể kết hợp nền tảng Thạc sĩ Quản trị Kinh doanh, tư duy Content storytelling và khả năng thống nhất hình ảnh thương hiệu đa điểm chạm để tạo tăng trưởng bền vững.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHƯƠNG 4: LỜI CẢM ƠN & LIÊN HỆ -->
+    <section class="section chapter-rose contact-section" id="contact">
+      <div class="container">
+        <div class="closing-statement reveal">
+          <p class="script-closing" data-ui-html="closingQuoteHtml">
+            “Cảm ơn Quý anh chị đã dành thời gian xem qua hồ sơ của tôi.<br />
+            Rất mong có cơ hội đồng hành và tạo nên những dấu ấn thương hiệu ý nghĩa cùng Quý công ty!”
+          </p>
+          <span class="closing-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="closing-grid reveal">
+          <div class="closing-left">
+            <div class="thankyou-scribble-box">
+              <span class="script-thankyou">Thank you!</span>
+              <svg class="thankyou-oval" viewBox="0 0 240 100" fill="none" aria-hidden="true">
+                <path d="M26 68C6 46 22 16 84 10C156 3 224 22 230 50C236 76 176 92 102 90C44 88 14 68 38 38" stroke="rgba(255,255,255,0.85)" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p class="closing-role-note" data-ui="closingRoleNote">Khánh Linh • Ứng tuyển vị trí Brand Executive</p>
+          </div>
+
+          <div class="closing-right">
+            <div class="contact-pill-row">
+              <div class="contact-circle-icon" aria-hidden="true">✉</div>
+              <div>
+                <span class="contact-kicker" data-ui="emailLabel">EMAIL</span>
+                <button type="button" class="contact-value-btn" id="copyEmailFooter">
+                  <span id="contactEmailText">khanhlinh.tr42@gmail.com</span>
+                  <span class="copy-mini-tag" data-ui="copyLabel">Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-pill-row">
+              <div class="contact-circle-icon" aria-hidden="true">☎</div>
+              <div>
+                <span class="contact-kicker" data-ui="phoneLabel">ĐIỆN THOẠI</span>
+                <a href="tel:0968830511" class="contact-value-link" id="contactPhoneLink">
+                  0968 830 511
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="footerYear">2026</span> <span data-ui="footerCopy">Khánh Linh — Brand Executive Portfolio.</span></p>
+      <a href="#top" class="back-to-top" data-ui="backToTop">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+
+  <!-- MODAL CASE STUDY CHI TIẾT -->
+  <dialog class="case-modal" id="caseModal" aria-labelledby="modalTitle">
+    <div class="modal-topbar">
+      <div class="modal-topbar-left">
+        <span class="modal-order" id="modalOrder">01</span>
+        <span class="modal-crumb" id="modalCrumb">Case Study</span>
+      </div>
+      <button type="button" class="modal-close" id="modalClose" aria-label="Đóng chi tiết dự án">
+        <span data-ui="modalClose">Đóng</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M18 6L6 18M6 6L18 18" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <!-- LIGHTBOX PHÓNG TO HÌNH ẢNH -->
+  <dialog class="lightbox-modal" id="lightboxModal" aria-label="Xem ảnh phóng to">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Đóng ảnh">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </dialog>
+
+  <!-- Toast thông báo -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="data-en.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
